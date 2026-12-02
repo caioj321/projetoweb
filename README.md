@@ -14,6 +14,8 @@ XAMPP -> https://www.apachefriends.org/pt_br/index.html
 
 Composer -> https://getcomposer.org/
 
+Laravel -> https://laravel.com/
+
 Passo a passo
 
 - Baixe o arquivo ZIP do repósitorio
@@ -24,25 +26,27 @@ Passo a passo
 
 - Acesse `http://localhost/phpmyadmin`
 
-- Importe o arquivo `teste_db.sql`
+- Crie uma database nova com o nome  `laravel_teste_db`
 
 - No terminal coloque `composer install`
+
+- Com o composer instalado, execute o comando `php artisan migrate` para realizar a migração das tabelas para o banco de dados
   
-- E coloque `composer serve`
+- E coloque `php artisan serve` para iniciar o projeto
 
 - Acesse `http://localhost:8000` 
 
-- Faça login com `admin` / `321`
+- Realize o cadastro e faça Login
 
 
-**Em caso de erro**
+~~**Em caso de erro**~~
 
-Certifique de o autoload.php está instalado, caso contrário verifique com o grupo o erro
+~~Certifique de o autoload.php está instalado, caso contrário verifique com o grupo o erro~~
 
-Após isso coloque o comando `composer serve`
+~~Após isso coloque o comando `composer serve`~~
 
-Caso o código não esteja funcionando por conta do composer coloque os seguintes comandos:
-`composer dump-autoload`
-`php -r "require 'vendor/autoload.php'; var_dump(class_exists('Dotenv\Dotenv'));"`
+~~Caso o código não esteja funcionando por conta do composer coloque os seguintes comandos:~~
+~~`composer dump-autoload`~~
+~~`php -r "require 'vendor/autoload.php'; var_dump(class_exists('Dotenv\Dotenv'));"`~~
 
 
