@@ -1,7 +1,7 @@
 Trabalho: Biblioteca 
 
 Integrantes
-Caio Eduardo Januario — PHP, HTML, Database
+Caio Eduardo Januario — PHP, HTML, Database, Laravel
 
 Victor Israel Michaili Rosa da Costa — CSS, Implementação do composer, MVC, Orientação de Objetos
 
