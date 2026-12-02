@@ -20,6 +20,7 @@
           <div class="alert alert-sucess">{{session('sucess')}}</div>
       @endif
     </div>
+    <div class="d-flex justify-content-center align-items-center" style="min-height: 70vh;">
     <h1 class="ms-auto me-auto mt-3" style="width: 500px"><b>Biblioteca WebTes</b></h1>
     <form action="{{route('login.post')}}" method="POST" class="ms-auto me-auto mt-3" style="width: 500px">
         @csrf
@@ -34,4 +35,5 @@
 </form>
 <a href="/cadastro">Cadastrar-se</a>
 </div>
+    </div>
 @endsection

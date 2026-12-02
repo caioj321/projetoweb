@@ -22,3 +22,4 @@
     </form>
     <a href="{{route('opcoes')}}" class="btn btn-dark">Voltar</a>
 </div>
+@endsection

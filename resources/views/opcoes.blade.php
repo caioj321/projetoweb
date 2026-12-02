@@ -4,9 +4,11 @@
 @section('content')
 
 <div>
-    <div>
+  <div class="d-flex flex-column justify-content-center align-items-center" style="min-height: 70vh;">
+    
     <h1><b>Menu de Opções</b></h1>
-    </div>
+    
+  
      <div class="mt-5">
       @if($errors->any())
       <div class="col-12">
@@ -27,3 +29,5 @@
     <a href="{{route('excluir')}}" class="btn btn-secondary">Excluir Conta</a>
     <a href="{{route('principal')}}" class="btn btn-secondary">Voltar</a>
 </div>
+</div>
+@endsection

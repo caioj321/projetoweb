@@ -3,7 +3,8 @@
 @section('content')
 
 <div>
-<h1><b>Menu Inicial, Bem vindo</b></h1>
+    <div class="d-flex flex-column justify-content-center align-items-center" style="min-height: 70vh;">
+<h1><b>Menu Inicial, Bem vindo</b></h1><br>
     <div class="mt-5">
       @if($errors->any())
       <div class="col-12">
@@ -20,11 +21,12 @@
           <div class="alert alert-sucess">{{session('sucess')}}</div>
       @endif
     </div>
+
 <a href="{{route('livro')}}" class="btn btn-primary">Ver acervo</a>
 <a href="{{route('opcoes')}}" class="btn btn-primary">Menu de Opções</a>
 <form action="{{route('logout')}}" method="POST">
     @csrf
     <button type="submit" class="btn btn-dark">Sair</button>
 </form>
-
+    </div>
 @endsection

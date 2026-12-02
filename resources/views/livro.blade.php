@@ -3,30 +3,33 @@
 
 @section('content')
 <div>
-    <h1><b>Livros Disponíveis</b></h1>
+    <h1 class="text-center"><b>Livros Disponíveis</b></h1>
     <p><small>Livros disponíveis no acervo são apresentados na tabela abaixo.</small></p>
-        <table class="table table-striped-columns">
+
+    <table class="table table-striped-columns">
         <thead>
             <tr>
                 <th>Código</th>
                 <th>Título</th>
                 <th>Autor</th>
-                <th>Numero de Páginas</th>
+                <th>Número de Páginas</th>
             </tr>
         </thead>
-            @foreach($livros as $livros)
+        <tbody>
+            @foreach($livros as $livro)
             <tr>
-                <td>{{$livros->id}}</td>
-                
-                <td>{{$livros->titulo}}</td>
-                
-                <td>{{$livros->autor}}</td>
-                
-                <td>{{$livros->nPaginas}}</td>
+                <td>{{$livro->id}}</td>
+                <td>{{$livro->titulo}}</td>
+                <td>{{$livro->autor}}</td>
+                <td>{{$livro->nPaginas}}</td>
             </tr>
             @endforeach
-
+        </tbody>
     </table>
-    <a href="{{route('sugerir')}}" class="btn btn-primary">Sugerir Livro</a>
-    <a href="{{route('principal')}}" class="btn btn-dark">Voltar</a>
+
+    <div class="d-flex justify-content-end gap-2">
+        <a href="{{route('sugerir')}}" class="btn btn-primary">Sugerir Livro</a>
+        <a href="{{route('principal')}}" class="btn btn-dark">Voltar</a>
+    </div>
 </div>
+@endsection
