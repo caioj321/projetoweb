@@ -30,7 +30,9 @@ Passo a passo
 
 - No terminal coloque `composer install`
 
-- Com o composer instalado, execute o comando `php artisan migrate` para realizar a migração das tabelas para o banco de dados
+- E depois coloque `composer global require laravel/installer` para realizar a instalação do laravel
+
+- Com o composer e o laravel instalados, execute o comando `php artisan migrate` para realizar a migração das tabelas para o banco de dados
   
 - E coloque `php artisan serve` para iniciar o projeto
 
