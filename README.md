@@ -28,11 +28,15 @@ Passo a passo
 
 - Crie uma database nova com o nome  `laravel_teste_db`
 
+- Copie este comando no terminal `cp .env.example .env` para copiar o env
+
 - No terminal coloque `composer install`
+
+- Depois gere sua chave com `php artisan key:generate`
 
 - E depois coloque `composer global require laravel/installer` para realizar a instalação do laravel
 
-- Com o composer e o laravel instalados, execute o comando `php artisan migrate` para realizar a migração das tabelas para o banco de dados
+- Com o composer e o laravel instalados, execute o comando `touch database/database.sqlite php artisan migrate` para realizar a migração das tabelas para o banco de dados
   
 - E coloque `php artisan serve` para iniciar o projeto
 
