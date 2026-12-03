@@ -9,13 +9,13 @@
         <?php echo csrf_field(); ?>
     <div class="mb-3">
         <label class="form-label">Título</label>
-        <input type="text" name="titulo" class="form-control" required>
+        <input type="text" name="titulo" class="form-control" placeholder="Titulo do Livro" required>
     <div class="mb-3">
         <label class="form-label">Autor</label>
-        <input type="text" name="autor" class="form-control" required>
+        <input type="text" name="autor" class="form-control" placeholder="Nome do Autor" required>
     <div class="mb-3">
         <label class="form-label">Número de Páginas</label>
-        <input type="text" name="nPaginas" class="form-control" required>
+        <input type="text" name="nPaginas" class="form-control" placeholder="Número de Páginas" required>
     </div>
     <button type="submit" class="btn-solid theme-primary">Sugerir Livro</button>
     </form>
