@@ -39,6 +39,8 @@ Passo a passo
 - E depois coloque `composer global require laravel/installer` para realizar a instalação do laravel
 
 - Com o composer e o laravel instalados, execute o comando `touch database/database.sqlite php artisan migrate` para realizar a migração das tabelas para o banco de dados
+
+- Coloque este comando `php artisan migrate:fresh` para garantir que não há nenhum dado desnecessário
   
 - E coloque `php artisan serve` para iniciar o projeto
 
