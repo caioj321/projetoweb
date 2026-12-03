@@ -16,6 +16,8 @@ Composer -> https://getcomposer.org/
 
 Laravel -> https://laravel.com/
 
+Insomnia Rest -> https://insomnia.rest/ 
+
 Passo a passo
 
 - Baixe o arquivo ZIP do repósitorio
@@ -44,6 +46,19 @@ Passo a passo
 
 - Realize o cadastro e faça Login
 
+**TESTES DA API FORAM REALIZADOS UTILIZANDO O CLIENTE HTTP INSOMNIA REST **
+
+- Baixe o arquivo "testes API"
+
+- Abrir o Insomnia
+
+- No menu do scratch pad, clique nos 3 pontos
+
+- Clique na sessão "import" clique na opção "From File"
+
+- Importe o arquivo testesAPI
+
+- Realize os testes
 
 ~~**Em caso de erro**~~
 
